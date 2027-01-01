@@ -11,10 +11,11 @@ reads the house and trials candidate draws, guards, freezes, take-outs and
 peels through the real physics before every delivery — at club, pro or
 champion level.
 
-The presentation is a clean broadcast frame: one scorebug (end, hammer,
-score, stones left), a zoomed house filling the screen, large glossy stones
-with red and yellow handles, sweepers working a polished brush trail, and a
-single bold shot call. Stones slide on pebble friction, curl harder as they
+The presentation is a clean landscape broadcast frame: the sheet runs left
+to right with the house large on the right filling the frame height, one
+scorebug (end, hammer, score, and the shot call), large glossy stones with
+red and yellow handles, and two sweepers working either side of a polished
+brush trail behind the moving stone. Stones slide on pebble friction, curl harder as they
 slow, collide granite-on-granite, and sweeping carries them farther and
 straightens the line. Hog line, free-guard zone, back line, hammer and
 closest-stone scoring are all enforced; a commentary desk reacts to every

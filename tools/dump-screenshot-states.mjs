@@ -35,7 +35,7 @@ coverMatch.stones = [
   stone('red-7-1', 'red', -0.66, -0.34),
   stone('yellow-7-2', 'yellow', -1.08, 0.78, -0.5),
   stone('red-7-2', 'red', 0.98, -0.88),
-  stone('yellow-7-3', 'yellow', 0.88, -2.45, -0.4),
+  stone('yellow-7-3', 'yellow', 1.35, -3.4, -0.4),
 ];
 coverMatch.thrown = { red: 2, yellow: 3 };
 coverMatch.deliveryIndex = 5;
@@ -90,28 +90,28 @@ const states = {
   cover: pack(coverMatch, {
     stones: coverSim.stones, deliveredId: coverSim.deliveredId,
     brushTrail: coverSim.brushTrail, sweeping: true,
-    banner: 'DRAW TO THE BUTTON', bannerSub: 'END 7 · SWEEP IT HOME',
+    shotCall: 'DRAW TO THE BUTTON', bannerSub: 'END 7 · SWEEP IT HOME',
     commentary: 'Sweep it home — RED is curling onto the button!',
-    camera: { scale: 145, centerY: -0.95 },
+    camera: { scale: 148, houseX: 872, centerY: 368 },
   }),
   aim: pack(aimMatch, {
     stones: aimMatch.stones, predictedPath: aimPrediction.path, predictedRest: aimPrediction.rest,
-    banner: 'READ THE CURL', bannerSub: 'DRAW · IN-TURN',
+    shotCall: 'DRAW', bannerSub: 'READ THE CURL · IN-TURN',
     commentary: 'The dotted line predicts the curl — mouse aims, click delivers.',
-    camera: { scale: 118, centerY: -1.15 },
+    camera: { scale: 148, houseX: 872, centerY: 368 },
   }),
   takeout: pack(takeMatch, {
     stones: takeSim.stones, deliveredId: takeSim.deliveredId,
     brushTrail: takeSim.brushTrail, impact: takeSim.collisions.at(-1) || null,
-    banner: 'TAKE-OUT!', bannerSub: 'GRANITE MEETS GRANITE',
+    shotCall: 'TAKE-OUT!', bannerSub: 'GRANITE MEETS GRANITE',
     commentary: 'Take-out weight — YELLOW shot stone is gone!',
-    camera: { scale: 145, centerY: -0.95 },
+    camera: { scale: 148, houseX: 872, centerY: 368 },
   }),
   result: pack(resultMatch, {
     stones: resultMatch.stones, winner: 'red',
-    banner: 'CHAMPIONS!', bannerSub: 'RED 6 — 4 YELLOW',
+    shotCall: 'FINAL', banner: 'CHAMPIONS!', bannerSub: 'RED 6 — 4 YELLOW',
     commentary: 'RED takes the championship 6–4. Press R for a rematch.',
-    camera: { scale: 140, centerY: -0.65 },
+    camera: { scale: 148, houseX: 872, centerY: 368 },
   }),
 };
 writeFileSync('/tmp/house-of-ice-states.json', JSON.stringify(states, null, 2));
