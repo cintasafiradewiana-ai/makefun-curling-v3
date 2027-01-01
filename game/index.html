@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOUSE OF ICE — Championship Curling</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #081426; height: 100%; overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #stage { display: flex; align-items: center; justify-content: center; height: 100vh;
+    background: radial-gradient(1200px 620px at 50% 38%, #14304f 0%, #081426 70%); }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; display: block;
+    border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.55); cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="ice" width="1280" height="720" aria-label="House of Ice championship curling game"></canvas>
+</div>
+<script type="module" src="./js/renderer-and-controls.js"></script>
+</body>
+</html>
